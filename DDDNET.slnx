@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path="eng/versions.props" />
+    <File Path="global.json" />
+    <File Path="NuGet.config" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/DDDNET.Domain/DDDNET.Domain.csproj" />
+    <Project Path="src/DDDNET.Infrastructure/DDDNET.Infrastructure.csproj" />
+    <Project Path="src/DDDNET.Web/DDDNET.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/DDDNET.Domain.Tests/DDDNET.Domain.Tests.csproj" />
+    <Project Path="test/DDDNET.Infrastructure.Tests/DDDNET.Infrastructure.Tests.csproj" />
+    <Project Path="test/DDDNET.Web.Tests/DDDNET.Web.Tests.csproj" />
+  </Folder>
+</Solution>
